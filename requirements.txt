@@ -1,0 +1,23 @@
+# Audio capture and processing
+numpy
+sounddevice
+soundfile
+scipy
+
+# NVIDIA Speech Recognition
+nemo_toolkit[asr]
+
+# NLP and punctuation restoration
+transformers
+
+# PyTorch CUDA 12.8
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+torchaudio==2.11.0
+
+# Compatible setuptools
+setuptools>=79,<82
+
+# Evaluation
+# jiwer
